@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex - Consumo PokeAPI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="pokedex">
+        <h1 class="title">Poke<span class="accent">dex</span></h1>
+
+        <div class="card">
+            <div class="pokemon-id" id="pokemon-id">#1</div>
+            <div class="image-wrap">
+                <img id="pokemon-image" src="" alt="Imagen del pokemon">
+            </div>
+            <h2 id="pokemon-name">Nombre</h2>
+            <div id="pokemon-types" class="types"></div>
+
+            <div class="controls">
+                <button id="prev-btn" class="btn">Anterior</button>
+                <button id="random-btn" class="btn btn-random">Aleatorio</button>
+                <button id="next-btn" class="btn">Siguiente</button>
+            </div>
+        </div>
+        <footer class="credit">Datos desde <a href="https://pokeapi.co/" target="_blank" rel="noopener">PokeAPI</a></footer>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
